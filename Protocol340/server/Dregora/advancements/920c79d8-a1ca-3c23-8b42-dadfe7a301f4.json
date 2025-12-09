@@ -1,0 +1,11 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "birch_forest": "2025-12-08 19:52:27 +0000",
+      "extreme_hills_with_trees": "2025-12-08 19:52:33 +0000",
+      "plains": "2025-12-08 19:52:11 +0000",
+      "river": "2025-12-08 19:52:26 +0000"
+    },
+    "done": false
+  }
+}
